@@ -31,7 +31,7 @@ Ve por pasos, con un mensaje corto en cada uno. Sáltate todo lo que la persona 
 **Paso 2. La marca.** Pregunta cómo mostrarla:
 
 - Con su logo: que arrastre el archivo a este chat. Tiene que ser PNG o SVG con fondo transparente
-- Con el nombre escrito: que diga el nombre y tú buscas la letra
+- Con el nombre escrito: que diga el nombre y tú buscas la letra. En rebote y anillo recomienda esta opción, porque se mueven letra por letra
 
 **Paso 3. Lo demás.** Pregunta estas tres cosas juntas:
 
@@ -39,7 +39,7 @@ Ve por pasos, con un mensaje corto en cada uno. Sáltate todo lo que la persona 
 2. Si quiere una frase corta debajo. Es opcional
 3. Vertical para reels e historias, horizontal para YouTube, o cuadrado
 
-Si usa su logo, avísale aquí que va a salir de un solo color.
+Si ya dio alguna, pregunta solo las que falten antes de crear el video. Si usa su logo, avísale aquí que va a salir de un solo color.
 
 **Paso 4. El video.** Dile que lo estás creando y que la primera vez tarda unos 4 minutos. Al terminar, dale la ruta del video y pregúntale si le cambia algo. Para cambiar algo se corre otra vez el script con los datos nuevos.
 
@@ -65,7 +65,9 @@ node "CARPETA/scripts/crear.mjs" --animacion franjas --nombre "Vinilo" --frase "
 | `--nombre` | El nombre de la marca. Obligatorio si no hay imagen |
 | `--imagen` | Ruta del logo, en lugar del nombre |
 | `--frase` | La frase de abajo |
-| `--fondo` `--tinta` `--acento` | Colores en formato `#rrggbb` |
+| `--fondo` | Color del fondo, en formato `#rrggbb` |
+| `--tinta` | Color del nombre, del logo en imagen y de la frase |
+| `--acento` | Color de los detalles: destellos de franjas, pelota de rebote y aro de anillo |
 | `--letra` | Cualquier letra de Google Fonts. Escoge una gruesa que vaya con la marca |
 | `--formato` | `vertical`, `horizontal`, `cuadrado` o `todos` |
 
