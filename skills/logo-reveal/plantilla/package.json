@@ -1,0 +1,12 @@
+{
+  "name": "logo-reveal",
+  "private": true,
+  "scripts": { "ver": "remotion studio src/index.tsx" },
+  "dependencies": {
+    "@remotion/cli": "4.0.485",
+    "react": "19.2.0",
+    "react-dom": "19.2.0",
+    "remotion": "4.0.485"
+  },
+  "devDependencies": { "@types/react": "19.2.2", "typescript": "5.9.3" }
+}
