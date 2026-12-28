@@ -15,27 +15,27 @@ Necesitas [Claude Code](https://claude.com/claude-code) y [Node.js](https://node
 Abre Claude Code y escribe la que quieras:
 
 ```text
-/logo-reveal franjas
-/logo-reveal foco
+/logo-reveal glitch
+/logo-reveal focus
 /logo-reveal pixel
-/logo-reveal rebote
-/logo-reveal anillo
+/logo-reveal bounce
+/logo-reveal dots
 ```
 
 También puedes escribir "quiero mi logo animado" y Claude te guía paso a paso. Tu video queda en la carpeta `logo-reveal/videos`. El primero tarda unos 4 minutos porque instala lo necesario.
 
 | Animación | Qué hace |
 |---|---|
-| **Franjas** | Un efecto glitch para tu logo |
-| **Foco** | Una revelación tipo reflector |
-| **Pixel** | Un toque digital |
-| **Rebote** | Un tono divertido |
-| **Anillo** | Un cierre elegante |
+| **Glitch** | Un efecto de TV |
+| **Focus** | Una revelación tipo reflector |
+| **Pixel** | Un armado en partículas |
+| **Bounce** | Un toque divertido |
+| **Dots** | Un cierre elegante |
 
 También puedes decirlo todo de una:
 
 ```text
-/logo-reveal rebote para mi heladería Bombo, fondo verde lima, letra verde oscura, vertical
+/logo-reveal bounce para mi heladería Bombo, fondo verde lima, letra verde oscura, vertical
 ```
 
 ## Usar tu logo
@@ -44,7 +44,7 @@ Cuando Claude te pregunte por tu marca, arrastra el archivo de tu logo al chat.
 
 - Tiene que ser PNG o SVG con fondo transparente
 - Sale de un solo color, el que tú elijas
-- En Rebote y Anillo se ve mejor el nombre escrito, porque se mueven letra por letra
+- En Bounce y Dots se ve mejor el nombre escrito, porque se mueven letra por letra
 
 Si no tienes el archivo, dile el nombre de tu marca y Claude busca una letra que le vaya.
 

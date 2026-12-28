@@ -6,7 +6,7 @@ import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { parseArgs } from "node:util";
 
-const ANIMACIONES = ["franjas", "foco", "pixel", "rebote", "anillo"], FORMATOS = ["vertical", "horizontal", "cuadrado"];
+const ANIMACIONES = ["glitch", "focus", "pixel", "bounce", "dots"], FORMATOS = ["vertical", "horizontal", "cuadrado"];
 const falla = (m) => { console.error(`\nNo se pudo crear el video. ${m}`); process.exit(1); };
 
 let o;

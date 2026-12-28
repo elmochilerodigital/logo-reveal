@@ -1,7 +1,7 @@
 ---
 name: logo-reveal
-description: Crea un video corto que presenta el logo o el nombre de una marca con una de cinco animaciones (franjas, foco, pixel, rebote, anillo). Úsala cuando alguien escriba /logo-reveal seguido del nombre de una animación, o pida animar su logo, hacer una intro o un cierre con su logo, o un logo reveal.
-argument-hint: franjas | foco | pixel | rebote | anillo
+description: Crea un video corto que presenta el logo o el nombre de una marca con una de cinco animaciones (glitch, focus, pixel, bounce, dots). Úsala cuando alguien escriba /logo-reveal seguido del nombre de una animación, o pida animar su logo, hacer una intro o un cierre con su logo, o un logo reveal.
+argument-hint: glitch | focus | pixel | bounce | dots
 ---
 
 # Logo reveal
@@ -14,11 +14,11 @@ Al final recibe un video MP4 de 3,5 segundos, sin sonido, con el logo de su marc
 
 | Nombre | Qué se ve |
 |---|---|
-| franjas | Efecto glitch. El logo llega cortado en diagonal, falla y encaja |
-| foco | Un reflector barre el nombre y su luz llena la pantalla |
-| pixel | El logo aparece en cuadros grandes que se afinan hasta quedar nítido |
-| rebote | Una pelota salta y cada golpe hace brotar una letra |
-| anillo | Las letras giran en un aro que se desenrolla |
+| glitch | Efecto de TV con falla. El logo se corta en franjas, se multiplica en una pared de copias y queda limpio |
+| focus | Una luz recorre el logo, lo descubre y llena la pantalla |
+| pixel | Partículas sueltas se juntan, forman el logo y al final cambian los colores |
+| bounce | Las letras caen, se aplastan y rebotan. Una pelota remata como punto final |
+| dots | Un aro partido se vuelve puntos y cada punto abre una letra |
 
 Si pidió una que no está, dile cuáles hay.
 
@@ -26,12 +26,12 @@ Si pidió una que no está, dile cuáles hay.
 
 Ve por pasos, con un mensaje corto en cada uno. Sáltate todo lo que la persona ya haya dicho. Habla en su idioma y sin términos técnicos.
 
-**Paso 1. La animación.** Si no dijo cuál, pregunta cuál le gusta y muestra las cinco numeradas, cada una con pocas palabras: Franjas, efecto glitch. Foco, revelación tipo reflector. Pixel, toque digital. Rebote, tono divertido. Anillo, cierre elegante.
+**Paso 1. La animación.** Si no dijo cuál, pregunta cuál le gusta y muestra las cinco numeradas, cada una con pocas palabras: Glitch, efecto de TV. Focus, revelación tipo reflector. Pixel, armado en partículas. Bounce, toque divertido. Dots, cierre elegante.
 
 **Paso 2. La marca.** Pregunta cómo mostrarla:
 
 - Con su logo: que arrastre el archivo a este chat. Tiene que ser PNG o SVG con fondo transparente
-- Con el nombre escrito: que diga el nombre y tú buscas la letra. En rebote y anillo recomienda esta opción, porque se mueven letra por letra
+- Con el nombre escrito: que diga el nombre y tú buscas la letra. En bounce y dots recomienda esta opción, porque se mueven letra por letra
 
 **Paso 3. Lo demás.** Pregunta estas tres cosas juntas:
 
@@ -49,14 +49,14 @@ Si prefiere no elegir, usa vertical, sin frase, y colores que vayan con su negoc
 
 - **Pegó una captura o una imagen sin archivo.** Pídele que arrastre el archivo original. Si no lo tiene, ofrécele usar el nombre escrito
 - **Es JPG o tiene fondo.** El script lo rechaza. Dile que busque la versión PNG o SVG transparente, que suele tenerla quien le diseñó el logo, u ofrécele usar el nombre escrito
-- **Pidió rebote o anillo con logo.** Esas dos mueven letra por letra. Con una imagen parten el logo en pedazos, así que recomiéndale el nombre escrito y deja que decida
+- **Pidió bounce o dots con logo.** Esas dos mueven letra por letra. Con una imagen parten el logo en pedazos, así que recomiéndale el nombre escrito y deja que decida
 
 ## Cómo hacer el video
 
 Corre el script desde la carpeta de trabajo de la persona. `CARPETA` es la carpeta donde está este archivo.
 
 ```bash
-node "CARPETA/scripts/crear.mjs" --animacion franjas --nombre "Vinilo" --frase "Tienda de discos" --fondo "#bb76ff" --tinta "#3b1d6b" --acento "#d6f382" --letra "Unbounded" --formato vertical
+node "CARPETA/scripts/crear.mjs" --animacion glitch --nombre "Vinilo" --frase "Tienda de discos" --fondo "#bb76ff" --tinta "#3b1d6b" --acento "#d6f382" --letra "Unbounded" --formato vertical
 ```
 
 | Opción | Para qué |
@@ -67,7 +67,7 @@ node "CARPETA/scripts/crear.mjs" --animacion franjas --nombre "Vinilo" --frase "
 | `--frase` | La frase de abajo |
 | `--fondo` | Color del fondo, en formato `#rrggbb` |
 | `--tinta` | Color del nombre, del logo en imagen y de la frase |
-| `--acento` | Color de los detalles: destellos de franjas, pelota de rebote y aro de anillo |
+| `--acento` | Color de los detalles: destellos de glitch y pelota de bounce |
 | `--letra` | Cualquier letra de Google Fonts. Escoge una gruesa que vaya con la marca |
 | `--formato` | `vertical`, `horizontal`, `cuadrado` o `todos` |
 

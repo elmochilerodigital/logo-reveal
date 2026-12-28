@@ -1,4 +1,4 @@
-import { random } from "remotion";
+import { interpolate, random } from "remotion";
 
 /** Lo que cada persona cambia. Vive en logo.json. */
 export type Datos = {
@@ -37,6 +37,8 @@ export const CUADROS = 105;
 export const limita = (n: number, a = 0, b = 1) => Math.min(b, Math.max(a, n));
 /** Avance de 0 a 1 entre dos cuadros */
 export const avance = (f: number, a: number, b: number) => limita((f - a) / (b - a));
+/** Sigue una lista de valores, uno por cada cuadro de la lista xs */
+export const tramo = (f: number, xs: number[], ys: number[], easing?: (n: number) => number) => interpolate(f, xs, ys, { extrapolateLeft: "clamp", extrapolateRight: "clamp", easing });
 export const mezcla = (a: number, b: number, t: number) => a + (b - a) * t;
 export const frena = (t: number) => 1 - Math.pow(1 - t, 3);
 export const suave = (t: number) => (t < 0.5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2);
